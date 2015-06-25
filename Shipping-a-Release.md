@@ -1,5 +1,6 @@
 * `grunt addtextdomain` and commit -- This will add the text domain to any new translateable strings that are missing it.
 * `grunt makepot` and commit -- This will make a new POT file containing the translations to upload to glotpress.
+  * Upload the generated pot file to [WordPress.com's GlotPress instance](https://translate.wordpress.com/projects/jetpack/) and let someone on the i18n team know (likely Jenia)
 * Update version numbers, in `jetpack.php` plugin headers, `package.json`, and the `JETPACK__VERSION` constant.
 * Add a changelog to readme.txt, but do _not_ update `Stable Version` until after it's deployed on WordPress.org. Update the WordPress Core version requirements and supported versions.
 * If you want to ship everything in master, if you can, rebase the current release branch (which should be entitled `branch-#.#`).  If this is a point release or there are things in master that we don't want to ship yet, just cherry-pick the changesets that you want out.
