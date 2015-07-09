@@ -8,7 +8,11 @@ If you’re interested in joining the beta group, [fill out this form](http://je
 
 ### [Want to contribute?](https://github.com/Automattic/jetpack/blob/master/CONTRIBUTING.md)
 
-Do you want to help testing new improvements, file and view bug reports, and submit patches? You're in the right place! Check the [list of recent commits](https://github.com/Automattic/Jetpack/commits/master), and [opened issues](https://github.com/Automattic/jetpack/issues). You can find some tips to help you submit great patches [here](https://github.com/Automattic/jetpack/blob/master/CONTRIBUTING.md).
+Do you want to help testing new improvements, file and view bug reports, and submit patches? You're in the right place! Check the [list of recent commits](https://github.com/Automattic/Jetpack/commits/master), and [opened issues](https://github.com/Automattic/jetpack/issues).
+
+You can find some tips to help you submit great patches [here](https://github.com/Automattic/jetpack/blob/master/CONTRIBUTING.md).
+
+You can also [sign up to be a Beta tester](http://jetpack.me/beta/).
 
 ![Jetpacktocat](https://octodex.github.com/images/jetpacktocat.png)
 [Jetpacktocat](https://octodex.github.com/jetpacktocat/)
