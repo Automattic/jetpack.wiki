@@ -56,6 +56,10 @@ Technical approach: Any notes on how we'll attack things from a technical standp
 
 Designs: This should be screenshots of the design
 
+Complete: A number from 0-100 representing (approximately) how far along this is
+
+Difficulty:  A number from 0-5 representing (approximately) how difficult this is
+
 Last Updated: Date (by @username)
 ```
 
