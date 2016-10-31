@@ -56,23 +56,9 @@ Technical approach: Any notes on how we'll attack things from a technical standp
 
 Designs: This should be screenshots of the design
 
-Complete: A number from 0-100 representing (approximately) how far along this is
+Complete: A number from 0-100% (including the % sign) representing (approximately) how far along this is
 
 Difficulty:  A number from 0-5 representing (approximately) how difficult this is
 
 Last Updated: Date (by @username)
-```
-
-<h3>Subissue</h3>
-
-<strong>Note that subissues may be issues or PRs</strong>
-
-```
-Master issue: #1234
-
-Synopsis: One or two sentences about what this subissue is aiming to acheive.
-
-Responsible: The GitHub username(s) of the parties responsible for handling this subissue.
-
-Details: further information/details as appropriate.
 ```
