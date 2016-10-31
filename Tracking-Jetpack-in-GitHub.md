@@ -58,7 +58,7 @@ Designs: This should be screenshots of the design
 
 Complete: A number from 0-100% (including the % sign) representing (approximately) how far along this is
 
-Difficulty:  A number from 0-5 representing (approximately) how difficult this is
+Difficulty:  A number from 1-40 representing (approximately) how difficult this is.  Imagine that each number from 1-10 indicates about half a day worth of work, or 4 hours of development
 
 Last Updated: Date (by @username)
 ```
