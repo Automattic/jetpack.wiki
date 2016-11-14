@@ -12,6 +12,8 @@ Do you want to help testing new improvements, file and view bug reports, and sub
 
 You can find some tips to help you submit great patches [here](https://github.com/Automattic/jetpack/blob/master/.github/CONTRIBUTING.md).
 
+Make sure you follow the [Code Guidelines](https://github.com/Automattic/jetpack/wiki/Code-Guidelines).
+
 You can also [sign up to be a Beta tester](http://jetpack.me/beta/).
 
 ![Jetpacktocat](https://octodex.github.com/images/jetpacktocat.png)
