@@ -13,9 +13,18 @@ These are some things to keep in mind when writing code for Jetpack plugin. Plea
 
 ### Widgets
 
-- make them support Customizer's Selective Refresh. Here's an [article about it](https://make.wordpress.org/core/2016/03/22/implementing-selective-refresh-support-for-widgets/)
-- some Widgets ported from WPCOM must only be registered if Jetpack is connected
+- make them support Customizer's Selective Refresh. Here's an [article about it](https://make.wordpress.org/core/2016/03/22/implementing-selective-refresh-support-for-widgets/) Also see [example 1](https://github.com/Automattic/jetpack/pull/3607/files) and [example 2](https://github.com/Automattic/jetpack/pull/3543/files).
+- some Widgets ported from WPCOM must only be registered if Jetpack is connected, wrapping their registration in something like
+```
+if ( Jetpack::is_active() ) {
+    register_widget( 'Cool_Widget' );
+}
+```
 - add the filter `jetpack_widget_name` to the widget title [as shown here](https://github.com/Automattic/jetpack/blob/447766aa676dfc78822d33af4f73535668eba063/modules/widgets/my-community.php#L37)
+```
+/** This filter is documented in modules/widgets/facebook-likebox.php */
+apply_filters( 'jetpack_widget_name', esc_html__( 'My Community', 'jetpack' ) ),
+```
 
 ### Translation
 
